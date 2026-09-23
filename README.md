@@ -27,14 +27,15 @@ mindmap
         Nodejs
         laravel
         Zod
-        FastAPI
-        Postgres
-        Mongodb
         Linux
       DevOps
         Git/Github
         Docker
         Linux
+      Nodejs
+      FastAPI
+      Postgres
+      Mongodb
     ((Aiming))
       Software Developer
       AI Engineering
