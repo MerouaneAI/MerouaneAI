@@ -18,12 +18,12 @@ mindmap
       HTML
       CSS
     ((Stack))
-      Frontend
+      ((Frontend))
         Next.js
         react
         Tailwindcss
         GSAP
-      Backend
+      ((Backend))
         Nodejs
         laravel
         Zod
@@ -31,7 +31,7 @@ mindmap
         Postgres
         Mongodb
         Linux
-      DevOps
+      ((DevOps))
         Git/Github
         Docker
         Linux
