@@ -8,7 +8,7 @@ SSE at **Elucidata** | Building scalable platforms at the intersection of **data
 ```mermaid
 mindmap
   root{{Software Developer}}
-    ((Languages))
+    (Languages)
       TypeScript
       Bash
       JavaScript
