@@ -9,30 +9,36 @@ SSE at **Elucidata** | Building scalable platforms at the intersection of **data
 mindmap
   root((Skills))
     ((Languages))
-      Python
-      JavaScript
       TypeScript
-      R
-      SQL
       Bash
-      PowerShell
-    ((Frameworks))
-      React
-      Flask
-      Django
-      FastAPI
-      Express
-      Electron
-      Next.js
-      Dash
-      R-Shiny
-      Streamlit
-      Pydantic
-      SQLAlchemy
-    ((AI/ML))
-    ((DevOps))
-    ((Cloud))
-      AWS
+      JavaScript
+      SQL
+      PHP
+      Python
+      HTML
+      CSS
+    ((Stack))
+      Frontend
+        Next.js
+        react
+        Tailwindcss
+        GSAP
+      Backend
+        Nodejs
+        laravel
+        Zod
+        FastAPI
+        Postgres
+        Mongodb
+        Linux
+      DevOps
+        Git/Github
+        Docker
+        Linux
+    ((Aiming))
+      Software Developer
+      AI Engineering
+      Data Science
 ```
 
 ### Connect with Me  
