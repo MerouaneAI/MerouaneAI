@@ -17,7 +17,7 @@ mindmap
       Python
       HTML
       CSS
-    ((Stack))
+    ))Stack((
       ((Frontend))
         Next.js
         react
