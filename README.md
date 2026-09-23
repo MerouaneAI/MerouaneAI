@@ -7,17 +7,17 @@ SSE at **Elucidata** | Building scalable platforms at the intersection of **data
 
 ```mermaid
 mindmap
-  root((🌟 Software Developer 🌟))
-    Stack
-      Languages
-        TypeScript
-        Bash
-        JavaScript
-        SQL
-        PHP
-        Python
-        HTML
-        CSS
+  root((Software Developer))
+    ((Languages))
+      TypeScript
+      Bash
+      JavaScript
+      SQL
+      PHP
+      Python
+      HTML
+      CSS
+    ((Stack))
       Frontend
         Next.js
         react
@@ -26,24 +26,16 @@ mindmap
       Backend
         Nodejs
         laravel
-        Fast-API
-        Postgres
-        MongoDB
         Zod
+        FastAPI
+        Postgres
+        Mongodb
         Linux
       DevOps
         Git/Github
         Docker
         Linux
-      Languages_2(Languages)
-        TypeScript
-        Python
-        Bash
-        SQL
-        PHP
-        HTML
-        CSS
-    Learning
+    ((Aiming))
       AI Engineering
       Data Science
 ```
