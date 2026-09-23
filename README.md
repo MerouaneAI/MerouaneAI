@@ -18,7 +18,7 @@ mindmap
       HTML
       CSS
     ))Stack((
-      ((Frontend))
+      )Frontend(
         Next.js
         react
         Tailwindcss
