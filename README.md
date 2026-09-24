@@ -4,7 +4,7 @@
 
 
 #
-**.  P O R T F O L I O**
+**.  #P O R T F O L I O**
 
 [Explore my full portfolio →](https://pratik-kumar.netlify.app/) — projects, writing, and everything I've built.
 
