@@ -13,17 +13,16 @@ More here → [Portfolio](https://merouane-portfolio.vercel.app/)
 #
 **S T A C K**
 
-- **Frontend:** Next.js, React, Tailwind CSS, GSAP, Vite
-- **Backend:** Node.js, Laravel, Zod, FastAPI, PostgreSQL, MongoDB
+- **Frontend:** Next.js, React, Tailwind CSS, GSAP
+- **Backend:** Node.js, Express, FastAPI, Laravel
 - **DevOps:** Git, Docker, Kubernetes, Linux
 
 
 #
 **R E A D Y    F O R**
 
-- Full-time roles in AI/ML or full-stack engineering
-- Freelance and contract projects
-- Open source collaboration
+- Software development opportunities
+- Serious collaborations
 
 
 #
