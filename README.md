@@ -2,13 +2,11 @@
 
 **Full Stack Engineer · AI/ML Enthusiast · Writer**
 
-──────────────────────────────
 
 ## 01. Portfolio
 
 [Explore my full portfolio →](https://pratik-kumar.netlify.app/) — projects, writing, and everything I've built.
 
-──────────────────────────────
 
 ## 02. Stack
 
@@ -16,7 +14,6 @@
 - **Backend:** Node.js, Laravel, Zod, FastAPI, PostgreSQL, MongoDB
 - **DevOps:** Git, Docker, Kubernetes, Linux
 
-──────────────────────────────
 
 ## 03. Ready for
 
@@ -24,7 +21,6 @@
 - Freelance and contract projects
 - Open source collaboration
 
-──────────────────────────────
 
 ## 04. Connect
 
