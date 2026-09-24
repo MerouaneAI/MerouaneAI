@@ -30,4 +30,4 @@ More here → [Portfolio](https://merouane-portfolio.vercel.app/)
 
 [LinkedIn](https://linkedin.com/in/pratik-kumar04) · [GitHub](https://github.com/pr2tik1) · [Substack](https://pratikkumar.substack.com/) · [Email](mailto:pr2tik1@gmail.com)
 
-Thanks for visiting — let's build something awesome together.
+Thanks for visiting.
