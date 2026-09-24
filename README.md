@@ -1,58 +1,33 @@
-# 👋 Hi, I'm Pratik Kumar  
-### 💻 Full Stack Engineer | AI/ML Enthusiast | Writer  
+# Hi, I'm Pratik Kumar
 
-SSE at **Elucidata** | Building scalable platforms at the intersection of **data, AI/ML, and infra**. Passionate about developer experience, product thinking, and intelligent systems.
+### Full Stack Engineer • AI/ML Enthusiast • Writer
 
-### Tech Snapshot
+SSE at **Elucidata** | Building scalable platforms at the intersection of data, AI/ML, and infrastructure.
 
-flowchart LR
-    root(["Software Developer"]):::mainNodes
+## 🔹 Focus
 
-    root --> Languages["Languages"]:::mainNodes
-    Languages --> TS[TypeScript]:::leafNodes
-    Languages --> Bash[Bash]:::leafNodes
-    Languages --> JS[JavaScript]:::leafNodes
-    Languages --> SQL[SQL]:::leafNodes
-    Languages --> PHP[PHP]:::leafNodes
-    Languages --> Py[Python]:::leafNodes
-    Languages --> HTML[HTML]:::leafNodes
-    Languages --> CSS[CSS]:::leafNodes
+* Full-Stack Development
+* Scalable Platforms
+* Intelligent Systems
+* AI Engineering & Data Science
 
-    root --> Stack["Stack"]:::mainNodes
-    Stack --> Frontend{{Frontend}}:::mainNodes
-    Frontend --> Next[Next.js]:::leafNodes
-    Frontend --> React[react]:::leafNodes
-    Frontend --> Tailwind[Tailwindcss]:::leafNodes
-    Frontend --> GSAP[GSAP]:::leafNodes
-    Frontend --> Vite[Vite]:::leafNodes
+## 🔹 Stack
 
-    Stack --> Backend{{Backend}}:::mainNodes
-    Backend --> Node[Nodejs]:::leafNodes
-    Backend --> Laravel[laravel]:::leafNodes
-    Backend --> Zod[Zod]:::leafNodes
-    Backend --> FastAPI[FastAPI]:::leafNodes
-    Backend --> Postgres[Postgres]:::leafNodes
-    Backend --> Mongo[Mongodb]:::leafNodes
-    Backend --> LinuxB[Linux]:::leafNodes
+**Languages:** Python, TypeScript, JavaScript, SQL, PHP, Bash
 
-    Stack --> DevOps{{DevOps}}:::mainNodes
-    DevOps --> Git[Git/Github]:::leafNodes
-    DevOps --> Docker[Docker]:::leafNodes
-    DevOps --> LinuxD[Linux]:::leafNodes
-    DevOps --> K8s[Kubernetes]:::leafNodes
+**Frontend:** Next.js, React, Tailwind CSS, GSAP, Vite
 
-    root --> Aiming["Aiming"]:::mainNodes
-    Aiming --> AI[AI Engineering]:::leafNodes
-    Aiming --> DS[Data Science]:::leafNodes
+**Backend:** Node.js, FastAPI, Laravel, Zod
 
-    classDef mainNodes fill:#4F583D,stroke:#363d2a,stroke-width:2px,color:#ffffff;
-    classDef leafNodes fill:#3B232E,stroke:#26161e,stroke-width:1px,color:#ffffff;
+**Databases:** PostgreSQL, MongoDB
 
-### Connect with Me  
-- [Portfolio](https://pratik-kumar.netlify.app)
-- [LinkedIn](https://linkedin.com/in/pratik-kumar04)
-- [GitHub](https://github.com/pr2tik1)
-- [Substack](https://pratikkumar.substack.com)
-- **pr2tik1@gmail.com**
+**DevOps & Tools:** Docker, Kubernetes, Git/GitHub, Linux
 
-Thanks for visiting! ✨ Let's build something awesome together.
+## 🔹 Connect
+
+* **Portfolio:** [pratik-kumar.netlify.app](https://pratik-kumar.netlify.app)
+* **LinkedIn:** [in/pratik-kumar04](https://linkedin.com/in/pratik-kumar04)
+* **Substack:** [pratikkumar.substack.com](https://pratikkumar.substack.com)
+* **Email:** pr2tik1@gmail.com
+
+**Thanks for visiting! ✨ Let's build something awesome together.**
