@@ -3,7 +3,7 @@
 **Full Stack Engineer · AI/ML Enthusiast · Writer**
 
 
-**0 1 .  P O R T F O L I O**
+##**0 1 .  P O R T F O L I O**
 
 [Explore my full portfolio →](https://pratik-kumar.netlify.app/) — projects, writing, and everything I've built.
 
