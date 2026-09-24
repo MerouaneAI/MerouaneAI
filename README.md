@@ -10,7 +10,7 @@
 
 ## 02. Stack
 
-- **Frontend:** Next.js, React, Tailwind CSS, GSAP, Vite
+-- **Frontend:** Next.js, React, Tailwind CSS, GSAP, Vite
 - **Backend:** Node.js, Laravel, Zod, FastAPI, PostgreSQL, MongoDB
 - **DevOps:** Git, Docker, Kubernetes, Linux
 
