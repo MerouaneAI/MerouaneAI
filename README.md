@@ -28,6 +28,6 @@ More here → [Portfolio](https://merouane-portfolio.vercel.app/)
 #
 **C O N N E C T**
 
-[LinkedIn](https://www.linkedin.com/in/nassim-merouane-rouibah-4a5721398/) · [Email](mailto:nassimmarouanai@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nassim-merouane-rouibah-4a5721398/) · [Email](mailto:[EMAIL_ADDRESS])
 
 Thanks for visiting.
