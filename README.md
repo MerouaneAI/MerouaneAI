@@ -28,6 +28,6 @@ More here → [Portfolio](https://merouane-portfolio.vercel.app/)
 #
 **C O N N E C T**
 
-[LinkedIn](https://linkedin.com/in/pratik-kumar04) · [GitHub](https://github.com/pr2tik1) · [Substack](https://pratikkumar.substack.com/) · [Email](mailto:pr2tik1@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nassim-merouane-rouibah-4a5721398/) · [Email](mailto:nassimmarouanai@gmail.com)
 
 Thanks for visiting.
